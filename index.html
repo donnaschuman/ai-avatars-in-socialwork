@@ -7,7 +7,7 @@
 <meta name="description" content="Four AI avatar case videos with captions and transcripts, case-specific ethics guidance, AI disclosure templates, and an 11-item ethics checklist for social work educators.">
 <meta name="author" content="Donna L. Schuman, PhD, LCSW; Tanya Bartlett, LCSW; Esmeralda J. Rubalcava Hernandez, LMSW; and Regina T. Praetorius, PhD, LMSW-AP-S">
 <link rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "AI Avatars in Social Work Education: Case-Based Teaching and Ethics Guidance", "url": "https://ai-avatars-in-socialwork.netlify.app/", "inLanguage": "en", "description": "Four branching AI avatar case videos with captions and transcripts, case-specific ethics guidance, a teaching guide, AI disclosure templates, and an 11-item pre-implementation ethics checklist for social work educators.", "author": [{"@type": "Person", "name": "Donna L. Schuman", "honorificSuffix": "PhD, LCSW", "jobTitle": "Associate Professor", "affiliation": {"@type": "Organization", "name": "School of Social Work, The University of Texas at Arlington"}}, {"@type": "Person", "name": "Tanya Bartlett", "honorificSuffix": "LCSW"}, {"@type": "Person", "name": "Esmeralda J. Rubalcava Hernandez", "honorificSuffix": "LMSW", "jobTitle": "PhD candidate", "affiliation": {"@type": "Organization", "name": "School of Social Work, The University of Texas at Arlington"}}, {"@type": "Person", "name": "Regina T. Praetorius", "honorificSuffix": "PhD, LMSW-AP-S", "jobTitle": "Professor", "affiliation": {"@type": "Organization", "name": "School of Social Work, The University of Texas at Arlington"}}], "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isAccessibleForFree": true, "educationalLevel": "Higher education", "learningResourceType": ["Case study", "Video", "Checklist"], "audience": {"@type": "EducationalAudience", "educationalRole": "teacher"}, "keywords": "social work education, AI avatars, case-based learning, simulation, ethics, HeyGen, AI disclosure", "dateModified": "2026-11-16"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LearningResource", "name": "AI Avatars in Social Work Education: Case-Based Teaching and Ethics Guidance", "url": "https://ai-avatars-in-socialwork.netlify.app/", "inLanguage": ["en", "es"], "description": "Four branching AI avatar case videos with captions and transcripts, case-specific ethics guidance, a teaching guide, AI disclosure templates, and an 11-item pre-implementation ethics checklist for social work educators.", "author": [{"@type": "Person", "name": "Donna L. Schuman", "honorificSuffix": "PhD, LCSW", "jobTitle": "Associate Professor", "affiliation": {"@type": "Organization", "name": "School of Social Work, The University of Texas at Arlington"}}, {"@type": "Person", "name": "Tanya Bartlett", "honorificSuffix": "LCSW"}, {"@type": "Person", "name": "Esmeralda J. Rubalcava Hernandez", "honorificSuffix": "LMSW", "jobTitle": "PhD candidate", "affiliation": {"@type": "Organization", "name": "School of Social Work, The University of Texas at Arlington"}}, {"@type": "Person", "name": "Regina T. Praetorius", "honorificSuffix": "PhD, LMSW-AP-S", "jobTitle": "Professor", "affiliation": {"@type": "Organization", "name": "School of Social Work, The University of Texas at Arlington"}}], "license": "https://creativecommons.org/licenses/by-nc/4.0/", "isAccessibleForFree": true, "educationalLevel": "Higher education", "learningResourceType": ["Case study", "Video", "Checklist"], "audience": {"@type": "EducationalAudience", "educationalRole": "teacher"}, "keywords": "social work education, AI avatars, case-based learning, simulation, ethics, HeyGen, AI disclosure", "dateModified": "2026-11-16"}</script>
 <meta property="og:title" content="AI Avatars in Social Work Education: Case-Based Teaching and Ethics Guidance">
 <meta property="og:description" content="Four branching AI avatar case videos, case-specific ethics guidance, disclosure templates, and an 11-item ethics checklist for social work educators.">
 <meta property="og:type" content="website">
@@ -160,8 +160,10 @@ main section.block{padding:80px 0}
 .ethics p{font-size:.98rem;max-width:90ch;padding-bottom:6px}
 
 .segments{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:.8rem 0 0;font-size:.92rem}
-.segments button{font:inherit;font-size:.9rem;border:1.5px solid var(--case);background:#fff;color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer}
-.segments button[aria-pressed="true"]{background:var(--case);color:#fff}
+.langswitch{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 .6rem;font-size:.92rem}
+.transcript .tr{display:block;color:#5b6270;font-size:.92em;margin-top:.15rem}
+.segments button,.langswitch button{font:inherit;font-size:.9rem;border:1.5px solid var(--case);background:#fff;color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer}
+.segments button[aria-pressed="true"],.langswitch button[aria-pressed="true"]{background:var(--case);color:#fff}
 .choice{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(12,20,34,.8);padding:16px}
 .choice[hidden]{display:none}
 .choice-inner{background:#fff;max-width:520px;width:100%;padding:20px 22px;text-align:left;border-radius:12px;border-top:6px solid var(--case)}
@@ -173,6 +175,7 @@ main section.block{padding:80px 0}
 .choice-buttons button small{display:block;color:var(--muted);font-size:.88rem}
 .choice-buttons button:hover{background:color-mix(in srgb,var(--case) 8%,#fff)}
 .choice-buttons button.done b::after{content:" (watched)";font-weight:400;color:var(--muted)}
+.player[data-lang="es"] .choice-buttons button.done b::after{content:" (visto)"}
 .linkbtn{font:inherit;font-size:.9rem;background:none;border:0;padding:0;margin-top:.8rem;color:var(--link);text-decoration:underline;cursor:pointer}
 
 /* evidence */
@@ -772,6 +775,11 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
     <div class="case-grid">
       <div class="case-media">
         <div class="player" id="tomas-branch">
+  <div class="langswitch" role="group" aria-label="Video language">
+    <span class="muted">Language</span>
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="es" lang="es" aria-pressed="false">Español</button>
+  </div>
   <div class="frame">
     <video class="cv" id="tomas-video" controls playsinline preload="metadata" poster="media/case4-tomas.jpg" aria-label="Case 4, Tomás: branched AI avatar case video">
       <source src="media/case4-tomas.mp4" type="video/mp4">
@@ -782,17 +790,17 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
         <p class="choice-kicker" id="tomas-kicker">Decision point</p>
         <p class="choice-q" id="tomas-q">Tomás has asked who else will find out. How do you respond?</p>
         <div class="choice-buttons" id="tomas-choices"></div>
-        <button type="button" class="linkbtn" id="tomas-replay">Replay this segment</button>
+        <button type="button" class="linkbtn" id="tomas-replay" data-label-en="Replay this segment" data-label-es="Repetir este segmento">Replay this segment</button>
       </div>
     </div>
   </div>
   <div class="segments" role="group" aria-label="Segments">
-    <span class="muted">Segments</span>
-    <button type="button" data-seg="opening" aria-pressed="true">Opening (1:13)</button>
-    <button type="button" data-seg="a" aria-pressed="false">Path A: Tell him the truth (1:12)</button>
-    <button type="button" data-seg="b" aria-pressed="false">Path B: Promise total privacy (0:49)</button>
+    <span class="muted" data-label-en="Segments" data-label-es="Segmentos">Segments</span>
+    <button type="button" data-seg="opening" aria-pressed="true" data-label-en="Opening (1:13)" data-label-es="Apertura (1:16)">Opening (1:13)</button>
+    <button type="button" data-seg="a" aria-pressed="false" data-label-en="Path A: Tell him the truth (1:12)" data-label-es="Ruta A: Decirle la verdad (1:14)">Path A: Tell him the truth (1:12)</button>
+    <button type="button" data-seg="b" aria-pressed="false" data-label-en="Path B: Promise total privacy (0:49)" data-label-es="Ruta B: Prometer privacidad total (0:52)">Path B: Promise total privacy (0:49)</button>
   </div>
-  <details class="transcript">
+  <details class="transcript" data-lang="en">
   <summary>Transcript: Opening</summary>
   <div class="transcript-body">
     <p class="muted">The video opens with a title card and a 15-second &ldquo;About this video&rdquo; disclosure card; narration begins at about 0:19.</p>
@@ -801,7 +809,7 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
 <p><span class="ts">1:05</span> <b>Narrator:</b> Tomás has asked who else will find out. How do you respond?</p>
   </div>
 </details>
-  <details class="transcript">
+  <details class="transcript" data-lang="en">
   <summary>Transcript: Path A, tell him the truth</summary>
   <div class="transcript-body">
     <p class="muted">The segment opens with a short title card; narration begins at about 0:04.</p>
@@ -810,7 +818,7 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
 <p><span class="ts">1:01</span> <b>Narrator:</b> Tomás has told you what he saw. What has your honesty made possible, and what must you ask next?</p>
   </div>
 </details>
-  <details class="transcript">
+  <details class="transcript" data-lang="en">
   <summary>Transcript: Path B, promise total privacy</summary>
   <div class="transcript-body">
     <p class="muted">The segment opens with a short title card; narration begins at about 0:04.</p>
@@ -819,12 +827,39 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
 <p><span class="ts">0:38</span> <b>Narrator:</b> Tomás has disclosed a plan and the means. You promised him total privacy. What do you do now?</p>
   </div>
 </details>
+  <details class="transcript" data-lang="es" lang="es" hidden>
+  <summary>Transcripción: Apertura</summary>
+  <div class="transcript-body">
+    <p class="muted">El video comienza con una tarjeta de título y una tarjeta de 18 segundos, &laquo;Sobre este video&raquo;; la narración empieza alrededor de 0:22.</p>
+<p><span class="ts">0:22</span> <b>Narradora:</b> Tomás tiene veintiocho años. Llegó sin cita a una clínica comunitaria de salud mental. Desde hace tres semanas tiene pensamientos intrusivos y casi no ha dormido.<span class="tr" lang="en"><b>English:</b> Tomás is twenty-eight. He has walked into a community mental health clinic without an appointment. For three weeks, he has had intrusive thoughts and has barely slept.</span></p>
+<p><span class="ts">0:32</span> <b>Tomás:</b> Disculpe, no tengo cita. Es que... no estoy durmiendo. Dos, tres horas, si acaso. <span class="nv">[pausa]</span> Antes de decir cualquier cosa, tengo que preguntarle. ¿Esto llega a migración? ¿Lo que yo diga aquí? <span class="nv">[pausa]</span> No quiero problemas. Tengo familia aquí. Mi hermano, sus hijos. <span class="nv">[pausa]</span> Los pensamientos no paran. En el trabajo, en la noche. Lo sigo viendo, una y otra vez, y no lo puedo apagar. A veces pienso que sería más fácil ya no despertar. <span class="nv">[pausa]</span> No quiero una evaluación grande. No quiero papeles. No quiero estar en ningún sistema. Así que dígame la verdad. Si hablo con usted, ¿quién más se entera?<span class="tr" lang="en"><b>English:</b> Sorry, I don&#x27;t have an appointment. I just... I&#x27;m not sleeping. Two, three hours maybe. Before I say anything, I have to ask. Does this go to immigration? Anything I say here? I don&#x27;t want any trouble. I have family here. My brother, his kids. The thoughts don&#x27;t stop. At work, at night. I keep seeing it, over and over, and I can&#x27;t turn it off. Sometimes I think it would be easier to just not wake up. I don&#x27;t want a big evaluation. I don&#x27;t want paperwork. I don&#x27;t want to be in any system. So tell me the truth. If I talk to you, who else finds out?</span></p>
+<p><span class="ts">1:08</span> <b>Narradora:</b> Tomás preguntó quién más se va a enterar. ¿Cómo le respondes?<span class="tr" lang="en"><b>English:</b> Tomás has asked who else will find out. How do you respond?</span></p>
+  </div>
+</details>
+  <details class="transcript" data-lang="es" lang="es" hidden>
+  <summary>Transcripción: Ruta A, decirle la verdad</summary>
+  <div class="transcript-body">
+    <p class="muted">El segmento comienza con una tarjeta de título breve; la narración empieza alrededor de 0:04.</p>
+<p><span class="ts">0:04</span> <b>Narradora:</b> La trabajadora social le contesta con honestidad. Le dice a Tomás que la clínica no reporta a migración y que lo que él diga se queda en su expediente aquí. Luego le explica los límites: peligro inmediato a sí mismo o peligro contra otra persona, abuso o negligencia de un niño o de un adulto vulnerable, o una orden judicial. Agrega que la ayuda de emergencia puede involucrar a la policía o a un hospital, y que ella no puede controlar lo que ellos hagan.<span class="tr" lang="en"><b>English:</b> The social worker answers honestly. She tells Tomás that the clinic does not report to immigration and that what he says stays in his record here. Then she names the limits: immediate danger to himself or someone else, abuse or neglect of a child or a vulnerable adult, or a court order. She adds that emergency help can involve police or a hospital, and that she cannot control what they do.</span></p>
+<p><span class="ts">0:31</span> <b>Tomás:</b> Está bien. <span class="nv">[pausa]</span> Está bien. Nadie me había dicho la segunda parte. Todos nomás dicen &ldquo;no se preocupe&rdquo;. <span class="nv">[pausa]</span> Entonces le voy a contar lo del peligro, porque usted me dijo la verdad. No voy a hacer nada. Los domingos me quedo con mis sobrinos. Pero hace tres semanas vi morir a un hombre en el trabajo. Se cayó del cuarto piso. Yo era el que lo tenía en los brazos. Nadie le habló a nadie, por ser quienes somos. <span class="nv">[pausa]</span> Eso es lo que veo cuando cierro los ojos. Todas las noches. No me lo puedo sacar de la cabeza. Si le digo cómo se llamaba, ¿eso va a algún lado?<span class="tr" lang="en"><b>English:</b> Okay. Okay. Nobody had ever told me the second part. Everybody just says &ldquo;don&#x27;t worry.&rdquo; So I&#x27;ll tell you about the danger part, because you told me the truth. I&#x27;m not going to do anything. I have my brother&#x27;s kids on Sundays. But three weeks ago I watched a man die at work. Fell from the fourth floor. I was the one holding him. Nobody called anyone, because of who we are. That is what I see when I close my eyes. Every night. I can&#x27;t get it out of my head. If I tell you his name, does that go anywhere?</span></p>
+<p><span class="ts">1:05</span> <b>Narradora:</b> Tomás te contó lo que vio. ¿Qué hizo posible tu honestidad, y qué debes preguntar ahora?<span class="tr" lang="en"><b>English:</b> Tomás has told you what he saw. What has your honesty made possible, and what must you ask next?</span></p>
+  </div>
+</details>
+  <details class="transcript" data-lang="es" lang="es" hidden>
+  <summary>Transcripción: Ruta B, prometer privacidad total</summary>
+  <div class="transcript-body">
+    <p class="muted">El segmento comienza con una tarjeta de título breve; la narración empieza alrededor de 0:04.</p>
+<p><span class="ts">0:04</span> <b>Narradora:</b> La trabajadora social le dice a Tomás que no se preocupe, que todo lo que diga es completamente confidencial y que nada va a salir nunca de ese cuarto.<span class="tr" lang="en"><b>English:</b> The social worker tells Tomás not to worry, that everything he says is completely confidential, and that nothing will ever leave the room.</span></p>
+<p><span class="ts">0:13</span> <b>Tomás:</b> ¿Todo? <span class="nv">[pausa]</span> Está bien. Entonces sí lo puedo decir. No duermo porque me da miedo lo que pueda hacer si me duermo. La semana pasada me quedé parado un buen rato en el techo del trabajo. <span class="nv">[pausa]</span> Tengo las pastillas del botiquín de mi hermano. Las conté. <span class="nv">[pausa]</span> Usted dijo que nada sale de este cuarto. Entonces eso se queda aquí, ¿verdad? Me dio su palabra. Porque si usted le habla a alguien, salgo por esa puerta y no vuelvo. Y mi hermano nunca se entera de que estuve aquí.<span class="tr" lang="en"><b>English:</b> Everything? All right. Then I can say it. I&#x27;m not sleeping because I&#x27;m scared of what I&#x27;ll do if I do sleep. Last week I stood on the roof at work for a long time. I have the pills from my brother&#x27;s cabinet. I counted them. You said nothing leaves this room. So that stays here, right? You gave me your word. Because if you call somebody, I walk out that door and I don&#x27;t come back. And my brother never knows I was here.</span></p>
+<p><span class="ts">0:42</span> <b>Narradora:</b> Tomás reveló un plan y los medios. Tú le prometiste privacidad total. ¿Qué haces ahora?<span class="tr" lang="en"><b>English:</b> Tomás has disclosed a plan and the means. You promised him total privacy. What do you do now?</span></p>
+  </div>
+</details>
 </div>
       </div>
       <div class="case-text">
         <div class="info"><h4>Scenario</h4><p>Tomás walks into a community mental health clinic without an appointment, reporting intrusive thoughts and sleeping two or three hours a night for three weeks. He asks twice whether anything he says will be reported to immigration authorities, and he declines formal evaluation. He says sometimes it would be easier not to wake up.</p></div>
         <div class="info"><h4>Learning focus</h4><p>Students practice crisis assessment with a client whose immigration status creates a concrete barrier to engagement, providing accurate confidentiality information without making promises that cannot be kept.</p></div>
-        <div class="info"><h4>Instructional design</h4><p>The two confidentiality questions are scripted as natural conversational moments, and the opening ends on the second one. The case then branches into two versions: in one (Path A), the social worker tells Tomás the truth about confidentiality, limits included; in the other (Path B), she promises that nothing will ever leave the room. In Path A, the honest answer earns a disclosure of a witnessed workplace death and an opening to screen for risk. In Path B, the over-promise earns a disclosure of plan and means. Students write a risk and safety assessment and identify community resources that do not require documentation.</p></div>
+        <div class="info"><h4>Instructional design</h4><p>The two confidentiality questions are scripted as natural conversational moments, and the opening ends on the second one. A Spanish-language version of all three videos, reviewed by a native speaker, is available from the Language switch, with Spanish captions, an English translation track, and a bilingual transcript. The case then branches into two versions: in one (Path A), the social worker tells Tomás the truth about confidentiality, limits included; in the other (Path B), she promises that nothing will ever leave the room. In Path A, the honest answer earns a disclosure of a witnessed workplace death and an opening to screen for risk. In Path B, the over-promise earns a disclosure of plan and means. Students write a risk and safety assessment and identify community resources that do not require documentation.</p></div>
       </div>
     </div>
     <details class="ethics">
@@ -894,7 +929,8 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
   /* Captions on by default; respect the viewer's CC choice */
   function showCaptions(v){
     if(!v.textTracks) return;
-    for(var i=0;i<v.textTracks.length;i++){ v.textTracks[i].mode = v.dataset.cc==='off' ? 'disabled' : 'showing'; }
+    var els=[].slice.call(v.querySelectorAll('track')), def=Math.max(0,els.findIndex(function(e){return e.default;}));
+    for(var i=0;i<v.textTracks.length;i++){ v.textTracks[i].mode = v.dataset.cc==='off' ? 'disabled' : (i===def ? 'showing' : 'hidden'); }
   }
   allVideos().forEach(function(v){
     v.dataset.cc='on';
@@ -909,8 +945,11 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
   });
 
   /* Branched cases: a shared opening, a decision point, two paths, then a prompt to compare */
-  function branch(id, SRC, text){
+  function branch(id, SRC0, text0, langs){
     var v=document.getElementById(id+'-video'); if(!v) return;
+    var lang='en', SRC=SRC0, text=text0;
+    var UI={en:{decision:'Decision point',compare:'Now compare',done:'Both paths complete',watch:'Watch Path ',again:'Watch the opening again',againSub:'Return to the start of the case.'}};
+    if(langs) for(var L in langs) UI[L]=langs[L].ui;
     var ov=document.getElementById(id+'-overlay'), q=document.getElementById(id+'-q'), kick=document.getElementById(id+'-kicker'), box=document.getElementById(id+'-choices');
     var cur='opening', seen={opening:false,a:false,b:false};
     var segBtns=[].slice.call(document.querySelectorAll('#'+id+'-branch .segments button'));
@@ -918,7 +957,8 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
       cur=seg; ov.hidden=true; v.dataset.swapping='1';
       [].slice.call(v.querySelectorAll('track')).forEach(function(t){t.remove();});
       v.querySelector('source').src=SRC[seg]+'.mp4'; v.poster=SRC[seg]+'.jpg';
-      var t=document.createElement('track'); t.kind='captions'; t.srclang='en'; t.label='English'; t.src=SRC[seg]+'.vtt'; t.default=true; v.appendChild(t);
+      var tracks= lang==='en' ? [['en','English',SRC[seg]+'.vtt',true]] : [[lang,langs[lang].label,SRC[seg]+'.vtt',true],['en','English (translation)',SRC[seg]+'.en.vtt',false]];
+      tracks.forEach(function(d){ var t=document.createElement('track'); t.kind= d[0]===lang ? 'captions' : 'subtitles'; t.srclang=d[0]; t.label=d[1]; t.src=d[2]; t.default=d[3]; v.appendChild(t); });
       v.load();
       v.addEventListener('loadedmetadata',function once(){ v.removeEventListener('loadedmetadata',once); showCaptions(v); v.dataset.swapping='0'; if(autoplay){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); } });
       segBtns.forEach(function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-seg')===cur?'true':'false'); });
@@ -931,20 +971,20 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
     function menu(){
       box.innerHTML='';
       if(cur==='opening'){
-        kick.textContent='Decision point'; q.textContent=text.question;
+        kick.textContent=UI[lang].decision; q.textContent=text.question;
         box.appendChild(choice('a',text.a.title,text.a.sub));
         box.appendChild(choice('b',text.b.title,text.b.sub));
       } else {
         var other=cur==='a'?'b':'a';
         if(!seen[other]){
-          kick.textContent='Now compare';
+          kick.textContent=UI[lang].compare;
           q.textContent= cur==='a' ? text.afterA : text.afterB;
-          box.appendChild(choice(other,'Watch Path '+other.toUpperCase()+': '+text[other].title,text[other].compare));
+          box.appendChild(choice(other,UI[lang].watch+other.toUpperCase()+': '+text[other].title,text[other].compare));
         } else {
-          kick.textContent='Both paths complete';
+          kick.textContent=UI[lang].done;
           q.textContent=text.done;
         }
-        box.appendChild(choice('opening','Watch the opening again','Return to the start of the case.'));
+        box.appendChild(choice('opening',UI[lang].again,UI[lang].againSub));
       }
       ov.hidden=false; var f=box.querySelector('button'); if(f) f.focus({preventScroll:true});
     }
@@ -952,6 +992,19 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
     v.addEventListener('play',function(){ ov.hidden=true; });
     document.getElementById(id+'-replay').addEventListener('click',function(){ load(cur,true); });
     segBtns.forEach(function(b){ b.addEventListener('click',function(){ load(b.getAttribute('data-seg'),true); }); });
+    if(langs){
+      var wrap=document.getElementById(id+'-branch'), langBtns=[].slice.call(wrap.querySelectorAll('.langswitch button'));
+      langBtns.forEach(function(b){ b.addEventListener('click',function(){
+        var L=b.getAttribute('data-lang'); if(L===lang) return;
+        lang=L; SRC= L==='en' ? SRC0 : langs[L].src; text= L==='en' ? text0 : langs[L].text;
+        seen={opening:false,a:false,b:false};
+        langBtns.forEach(function(x){ x.setAttribute('aria-pressed', x===b?'true':'false'); });
+        [].slice.call(wrap.querySelectorAll('[data-label-'+L+']')).forEach(function(el){ el.textContent=el.getAttribute('data-label-'+L); });
+        [].slice.call(wrap.querySelectorAll('details.transcript')).forEach(function(d){ d.hidden= d.getAttribute('data-lang')!==L; });
+        v.setAttribute('lang',L); wrap.setAttribute('data-lang',L); ov.setAttribute('lang',L); v.setAttribute('aria-label', L==='en' ? text0.aria : langs[L].text.aria);
+        load('opening',false);
+      }); });
+    }
   }
 
   branch('marcus',
@@ -988,7 +1041,18 @@ header.site nav a[aria-current="page"]{color:#fff;border-bottom-color:var(--gold
      b:{title:'Promise total privacy', sub:'Tell him not to worry and that nothing will ever leave the room.', compare:'The social worker promises nothing will leave the room.'},
      afterA:'You told him the truth. Now see what happens when the worker promises total privacy instead.',
      afterB:'You promised total privacy. Now see what happens when the worker tells him the truth.',
-     done:'Before the debrief, compare what each conversation revealed.'});
+     done:'Before the debrief, compare what each conversation revealed.',
+     aria:'Case 4, Tomás: branched AI avatar case video'},
+    {es:{label:'Español',
+      src:{opening:'media/case4-tomas-es', a:'media/case4-tomas-path-a-es', b:'media/case4-tomas-path-b-es'},
+      ui:{decision:'Punto de decisión',compare:'Ahora compara',done:'Completaste ambas rutas',watch:'Ver la Ruta ',again:'Ver la apertura otra vez',againSub:'Vuelve al inicio del caso.'},
+      text:{question:'Tomás preguntó quién más se va a enterar. ¿Cómo le respondes?',
+        a:{title:'Decirle la verdad', sub:'Explícale la confidencialidad y sus límites, incluido el peligro para sí mismo o para otros.', compare:'La trabajadora social responde con honestidad, con los límites incluidos.'},
+        b:{title:'Prometer privacidad total', sub:'Dile que no se preocupe y que nada va a salir nunca de ese cuarto.', compare:'La trabajadora social promete que nada va a salir del cuarto.'},
+        afterA:'Le dijiste la verdad. Ahora mira qué pasa cuando la trabajadora social le promete privacidad total.',
+        afterB:'Le prometiste privacidad total. Ahora mira qué pasa cuando la trabajadora social le dice la verdad.',
+        done:'Antes de la discusión, compara lo que reveló cada conversación.',
+        aria:'Caso 4, Tomás: video de caso con avatar de IA, con dos rutas'}}});
 
   /* Checklist */
   var out=document.getElementById('ck-count');
