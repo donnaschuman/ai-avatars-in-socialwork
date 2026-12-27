@@ -9,7 +9,7 @@ Live: https://ai-avatars-in-socialwork.netlify.app
 
 ## How to cite
 
-Schuman, D. L., Bartlett, T., Rubalcava Hernandez, E. J., & Praetorius, R. T. (2026). *AI avatars in social work education: Case-based teaching and ethics guidance* (Version 2.3.0) [Open educational resource]. Zenodo. https://doi.org/10.5281/zenodo.23442035
+Schuman, D. L., Bartlett, T., Rubalcava Hernandez, E. J., & Praetorius, R. T. (2026). *AI avatars in social work education: Case-based teaching and ethics guidance* (Version 2.4.0) [Open educational resource]. Zenodo. https://doi.org/10.5281/zenodo.23442035
 
 The DOI above (concept DOI) always resolves to the newest version. Each GitHub release is archived on Zenodo with its own version DOI; v2.2.0 is https://doi.org/10.5281/zenodo.23442036. Citation metadata is in `CITATION.cff`.
 
